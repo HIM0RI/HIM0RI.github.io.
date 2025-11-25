@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FitZone Gym - Nâng tầm sức khỏe, Thay đổi cuộc sống</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #e74c3c;
+            --dark: #2c3e50;
+        }
+        body { font-family: 'Segoe UI', sans-serif; }
+        .navbar { background: var(--dark); }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600') center/cover no-repeat;
+            height: 90vh; color: white;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: var(--primary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .price-card {
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        .price-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-10px);
+        }
+        .trainer-img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid var(--primary);
+        }
+        footer { background: var(--dark); color: #ddd; }
+        .btn-primary { background: var(--primary); border: none; }
+        .btn-primary:hover { background: #c0392b; }
+    </style>
+</head>
+<body>
+
+<!-- Header & Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="#">Master Gym</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Trang chủ</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Dịch vụ</a></li>
+                <li class="nav-item"><a class="nav-link" href="#price">Bảng giá</a></li>
+                <li class="nav-item"><a class="nav-link" href="#trainers">HLV</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Liên hệ</a></li>
+                <li class="nav-item ms-3">
+<a href="tel:0123456789" class="btn btn-primary">Đăng ký ngay</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero d-flex align-items-center text-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold">Master Gym</h1>
+        <p class="lead fs-2 mb-4">Nâng tầm sức khỏe – Thay đổi cuộc sống</p>
+        <a href="#register" class="btn btn-primary btn-lg px-5 py-3">Dùng thử miễn phí 7 ngày</a>
+    </div>
+</section>
+
+<!-- Giới thiệu -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Chào mừng đến với FitZone Gym</h2>
+        </div>
+        <div class="row">
+            <div class="col-lg-6">
+                <p class="lead">
+                    FitZone Gym là phòng tập hiện đại bậc nhất với trang thiết bị tiêu chuẩn quốc tế, không gian rộng rãi, sạch sẽ và thoáng mát.
+                </p>
+                <ul class="list-unstyled">
+                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> Khu vực tập tạ, cardio, máy chạy đầy đủ</li>
+                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> Phòng riêng Yoga, Boxing, Zumba</li>
+                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> Đội ngũ HLV chuyên nghiệp, tận tâm</li>
+                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> Hỗ trợ 1-1 với huấn luyện viên cá nhân</li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" class="img-fluid rounded shadow" alt="FitZone Gym">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Dịch vụ -->
+<section id="services" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Dịch vụ nổi bật</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="text-center">
+                    <i class="fas fa-dumbbell fa-4x text-primary mb-3"></i>
+                    <h5>Gym - Fitness</h5>
+                    <p>Máy chạy, tạ đơn, tạ đòn, máy tập lực đầy đủ</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="text-center">
+                    <i class="fas fa-leaf fa-4x text-primary mb-3"></i>
+                    <h5>Yoga & Thiền</h5>
+                    <p>Lớp học với giảng viên giàu kinh nghiệm</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="text-center">
+                    <i class="fas fa-boxing-glove fa-4x text-primary mb-3"></i>
+                    <h5>Kickboxing / Boxing</h5>
+<p>Rèn luyện sức bền, đốt mỡ cực nhanh</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="text-center">
+                    <i class="fas fa-music fa-4x text-primary mb-3"></i>
+                    <h5>Zumba / Aerobic</h5>
+                    <p>Lớp nhóm vui nhộn, phù hợp mọi lứa tuổi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Không gian phòng tập</h2>
+        </div>
+        <div class="row g-3">
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1530549385786-5ba8261dde83?w=600" class="img-fluid rounded" alt=""></div>
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1570545887596-2a4c080cf5d8?w=600" class="img-fluid rounded" alt=""></div>
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1593079831268-88f4722e0d90?w=600" class="img-fluid rounded" alt=""></div>
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1518614369273-3f3b9bb8c1fa?w=600" class="img-fluid rounded" alt=""></div>
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1549570652-97324981a6fd?w=600" class="img-fluid rounded" alt=""></div>
+            <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1517251484632-36a457f0d18b?w=600" class="img-fluid rounded" alt=""></div>
+        </div>
+    </div>
+</section>
+
+<!-- Đội ngũ HLV -->
+<section id="trainers" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Đội ngũ huấn luyện viên</h2>
+        </div>
+        <div class="row justify-content-center g-5">
+            <div class="col-md-4 text-center">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500" class="trainer-img mb-3" alt="HLV Nam">
+                <h5>HLV Nam</h5>
+                <p>Chuyên gia thể hình & tăng cơ<br><strong>5 năm kinh nghiệm</strong></p>
+            </div>
+            <div class="col-md-4 text-center">
+                <img src="https://images.unsplash.com/photo-1584467735815-f778f274e9be?w=500" class="trainer-img mb-3" alt="HLV Nữ">
+                <h5>HLV Linh</h5>
+                <p>Chuyên giảm cân & giữ dáng<br><strong>4 năm kinh nghiệm</strong></p>
+            </div>
+            <div class="col-md-4 text-center">
+                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500" class="trainer-img mb-3" alt="HLV Yoga">
+                <h5>HLV Minh</h5>
+                <p>Chuyên gia Yoga quốc tế<br><strong>8 năm kinh nghiệm</strong></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Bảng giá -->
+<section id="price" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Bảng giá tham khảo</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="price-card text-center p-4 border rounded shadow">
+                    <h4>1 Tháng</h4>
+                    <h2 class="text-primary">300.000đ</h2>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="price-card text-center p-4 border rounded shadow">
+                    <h4>3 Tháng</h4>
+                    <h2 class="text-primary">750.000đ</h2>
+                    <small class="text-success">Tiết kiệm 150k</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="price-card text-center p-4 border rounded shadow">
+                    <h4>6 Tháng</h4>
+                    <h2 class="text-primary">1.200.000đ</h2>
+                    <small class="text-success">Chỉ 200k/tháng</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="price-card text-center p-4 border rounded shadow">
+                    <h4>12 Tháng</h4>
+                    <h2 class="text-primary">2.000.000đ</h2>
+                    <small class="text-success">Siêu tiết kiệm!</small>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <p class="fs-5">PT cá nhân: 250.000 – 500.000đ / buổi</p>
+        </div>
+    </div>
+</section>
+
+<!-- Lịch hoạt động -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Lịch hoạt động</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <h5><i class="fas fa-clock text-primary"></i> Giờ mở cửa</h5>
+                <p class="fs-4">5:00 – 22:00 (mọi ngày trong tuần)</p>
+            </div>
+            <div class="col-md-6">
+                <h5>Lớp học trong ngày</h5>
+                <ul class="list-group">
+                    <li class="list-group-item">Yoga: 6:00 – 7:00</li>
+                    <li class="list-group-item">Kickboxing: 17:00 – 18:00</li>
+                    <li class="list-group-item">Zumba: 19:00 – 20:00</li>
+                    <li class="list-group-item">PT cá nhân: linh hoạt theo lịch hẹn</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Form đăng ký dùng thử -->
+<section id="register" class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">Đăng ký dùng thử miễn phí 7 ngày</h2>
+                </div>
+<form class="row g-3 border p-4 rounded shadow bg-white">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control" placeholder="Họ và tên" required>
+                    </div>
+                    <div class="col-md-6">
+                        <input type="tel" class="form-control" placeholder="Số điện thoại" required>
+                    </div>
+                    <div class="col-12">
+                        <input type="email" class="form-control" placeholder="Email (tuỳ chọn)">
+                    </div>
+                    <div class="col-12 text-center">
+                        <button type="submit" class="btn btn-primary btn-lg px-5">Đăng ký ngay</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Liên hệ & Bản đồ -->
+<section id="contact" class="py-5 bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Liên hệ với chúng tôi</h2>
+        </div>
+        <div class="row">
+            <div class="col-lg-6">
+                <p><i class="fas fa-map-marker-alt text-primary"></i> Số 123, Đường ABC, Thành phố XYZ</p>
+                <p><i class="fas fa-phone text-primary"></i> Hotline: <a href="tel:0123456789">0123 456 789</a></p>
+                <p><i class="fas fa-envelope text-primary"></i> Email: info@fitzone.vn</p>
+                <p>
+                    <a href="#" class="btn btn-outline-primary me-2"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#" class="btn btn-outline-danger me-2"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="https://zalo.me/0123456789" class="btn btn-outline-info"><i class="fab fa-facebook-messenger"></i> Zalo</a>
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.…4377e4e8475a!2sLandmark%2081!5e0!3m2!1svi!2s!4v1698000000000" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 text-center">
+    <div class="container">
+        <p>&copy; 2025 FitZone Gym. Thiết kế bởi bạn ❤️</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
